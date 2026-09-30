@@ -1,6 +1,8 @@
 import json
 import sys
 
+import utils.transport
+import utils.session
 def parse_cargo_json(filepath):
     with open(filepath, 'r') as f:
         for line in f:
